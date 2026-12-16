@@ -1,7 +1,7 @@
 # creating a tuple
 colours = ("red","blue","yellow")
 
-'''# creating a tuple with 1 item
+creating a tuple with 1 item
 fruit = ("apple",)
 fruit_1= tuple(("apple"))
 
@@ -30,7 +30,7 @@ for i in colours:
 #concatenate 2 tuple
 more_colours = ("blue", "brown")
 colours = colours + more_colours
-print(colours)'''
+print(colours)
 
 #unpacking the tuple
 colour1, colour2, colour3 = colours
